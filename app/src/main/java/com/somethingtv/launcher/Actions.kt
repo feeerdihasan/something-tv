@@ -12,7 +12,8 @@ import android.provider.Settings
  * first, then Xiaomi (MiTV-MOSR4, Google TV 11); a missing app just falls through.
  */
 object TvActions {
-    fun liveTv(c: Context) = launchApp(c, "com.tcl.tv") || launchApp(c, "com.mitv.livetv")
+    fun liveTv(c: Context) = launchApp(c, "com.tcl.tv") || launchApp(c, "com.mitv.livetv") ||
+        launchApp(c, "com.mediatek.wwtv.tvcenter") // MediaTek TV app (e.g. TCL/iFFALCON Google TV 14)
     fun media(c: Context) = launchApp(c, "com.tcl.ui_mediaCenter") || launchApp(c, "com.xiaomi.mitv.mediaexplorer")
 
     // Both source menus answer the standard Android TV "view inputs" action.
